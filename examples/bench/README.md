@@ -171,6 +171,7 @@ judgments/
 {
   "schema_version": "how2bench.generation.v1",
   "generator_id": "abc123",
+  "generation_prompt_sha256": "e3b0c44298fc...",
   "source_example_id": "doc-042",
   "topic": "Food & Dining",
   "goal": "Make a simple pasta carbonara",
@@ -189,17 +190,19 @@ judgments/
 {
   "schema_version": "how2bench.judgment.v1",
   "judge_id": "xyz789",
+  "judge_prompt_sha256": "a1b2c3d4e5f6...",
   "source_example_id": "doc-042",
   "topic": "Food & Dining",
   "goal": "Make a simple pasta carbonara",
   "steps": ["Boil water and cook pasta", "..."],
+  "resources": ["pasta", "eggs", "pancetta", "pecorino cheese"],
   "predicted_steps": ["Boil salted water and cook spaghetti al dente.", "..."],
   "reasoning": "The predicted steps correctly follow the reference procedure...",
   "critical_failures": [],
   "has_failure": false,
   "n_failures": 0,
   "parse_failed": false,
-  "judge": { "backend": "vllm", "provider": null, "model": "how2everything/how2judge" }
+  "judge": { "backend": "vllm", "provider": "", "model": "how2everything/how2judge" }
 }
 ```
 
